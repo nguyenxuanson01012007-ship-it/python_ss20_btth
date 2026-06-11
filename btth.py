@@ -1,4 +1,4 @@
-    import logging
+import logging
 
 logging.basicConfig(
     filename="arena_tickets.log",
@@ -32,7 +32,7 @@ ticket_db = [
 
 
 def display_tickets(tickets):
-    """Hiển thị danh sách vé."""
+
 
     logging.info("User viewed ticket list.")
 
@@ -71,7 +71,7 @@ def display_tickets(tickets):
 
 
 def get_valid_price():
-    """Nhập giá vé hợp lệ."""
+
 
     while True:
         try:
@@ -108,7 +108,7 @@ def get_valid_seat_number(message):
 
 
 def book_ticket(tickets):
-    """Đặt vé mới."""
+
 
     print("\n--- ĐẶT VÉ MỚI ---")
 
@@ -202,7 +202,6 @@ def change_seat(tickets):
 
 
 def cancel_ticket(tickets):
-    """Hủy vé."""
 
     print("\n--- HỦY VÉ ---")
 
@@ -244,11 +243,6 @@ def cancel_ticket(tickets):
 
 
 def calculate_total_revenue(ticket_list):
-    """
-    Tính doanh thu hợp lệ.
-    Chỉ cộng vé Booked.
-    """
-
     total_revenue = 0.0
 
     for ticket in ticket_list:
@@ -264,7 +258,7 @@ def calculate_total_revenue(ticket_list):
 
 
 def calculate_revenue(tickets):
-    """Báo cáo doanh thu."""
+
 
     print("\n--- BÁO CÁO DOANH THU ---")
 
@@ -323,7 +317,7 @@ def calculate_revenue(tickets):
 
 
 def display_menu():
-    """Hiển thị menu."""
+
 
     print("\n=== HỆ THỐNG QUẢN LÝ VÉ RIKKEI ESPORTS ===")
     print("1. Xem danh sách vé đã bán")
